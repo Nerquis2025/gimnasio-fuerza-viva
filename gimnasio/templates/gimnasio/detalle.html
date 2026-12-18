@@ -8,5 +8,5 @@
     <dt>Plan</dt><dd>{{ socio.plan }}</dd>
     <dt>Inscripción</dt><dd>{{ socio.inscripcion }}</dd>
 </dl>
-<p><a href="{% url 'socios' %}">Volver a socios</a></p>
+<p><a href="{% url 'editar' socio.id %}">Editar</a> · <a href="{% url 'eliminar' socio.id %}">Eliminar</a> · <a href="{% url 'socios' %}">Volver a socios</a></p>
 {% endblock %}

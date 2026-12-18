@@ -4,5 +4,5 @@
 {% block encabezado %}Gestión de socios y pagos{% endblock %}
 {% block contenido %}
 <section><h2>Socios registrados</h2>{% include "gimnasio/lista_socios.html" %}</section>
-<section><h2>Pagos registrados</h2><table><thead><tr><th>Socio</th><th>Plan</th><th>Fecha</th><th>Monto</th></tr></thead><tbody>{% for pago in pagos %}<tr><td>{{ pago.socio }}</td><td>{{ pago.plan }}</td><td>{{ pago.fecha }}</td><td>${{ pago.monto }}</td></tr>{% empty %}<tr><td colspan="4">No hay pagos.</td></tr>{% endfor %}</tbody></table><p>En este avance los registros se administran desde el panel de Django.</p></section>
+<section><h2>Pagos registrados</h2><p><a href="{% url 'registrar_pago' %}">Registrar pago</a></p><table><thead><tr><th>Socio</th><th>Plan</th><th>Fecha</th><th>Monto</th><th>Acciones</th></tr></thead><tbody>{% for pago in pagos %}<tr><td>{{ pago.socio }}</td><td>{{ pago.plan }}</td><td>{{ pago.fecha }}</td><td>${{ pago.monto }}</td><td><a href="{% url 'editar_pago' pago.id %}">Editar</a> · <a href="{% url 'eliminar_pago' pago.id %}">Eliminar</a></td></tr>{% empty %}<tr><td colspan="5">No hay pagos.</td></tr>{% endfor %}</tbody></table></section>
 {% endblock %}

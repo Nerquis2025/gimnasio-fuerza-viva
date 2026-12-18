@@ -1,0 +1,12 @@
+{% extends "gimnasio/base.html" %}
+{% block titulo %}Confirmar eliminación{% endblock %}
+{% block encabezado %}Confirmar eliminación{% endblock %}
+{% block contenido %}
+<p>¿Deseas eliminar el registro {{ objeto }}?</p>
+{% if aviso %}<p>{{ aviso }}</p>{% endif %}
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Confirmar eliminación</button>
+</form>
+<p><a href="{% url 'socios' %}">Cancelar</a></p>
+{% endblock %}
