@@ -1,0 +1,7 @@
+{% extends "gimnasio/base.html" %}
+{% load static %}
+{% block titulo %}Planes y precios{% endblock %}
+{% block encabezado %}Planes y precios{% endblock %}
+{% block contenido %}
+<section><h2>Planes disponibles</h2><p>Compara la duración y el precio referencial de cada membresía.</p><table><caption>Planes de membresía de Fuerza Viva</caption><thead><tr><th scope="col">Plan</th><th scope="col">Duración</th><th scope="col">Precio referencial</th></tr></thead><tbody>{% for plan in planes %}<tr><td>{{ plan.nombre }}</td><td>{{ plan.duracion }} meses</td><td>${{ plan.precio }}</td></tr>{% empty %}<tr><td colspan="3">No hay planes.</td></tr>{% endfor %}</tbody></table><p><em>Los precios son ficticios y deben confirmarse con el cliente.</em></p><p>Revisa <a href="{% url 'clases' %}">los horarios</a> o <a href="{% url 'clase_prueba' %}">solicita una clase de prueba</a>.</p></section>
+{% endblock %}

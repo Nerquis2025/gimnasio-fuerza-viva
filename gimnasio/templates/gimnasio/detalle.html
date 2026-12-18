@@ -1,0 +1,12 @@
+{% extends "gimnasio/base.html" %}
+{% block titulo %}Detalle del socio{% endblock %}
+{% block encabezado %}Detalle del socio{% endblock %}
+{% block contenido %}
+<dl>
+    <dt>Nombre</dt><dd>{{ socio.nombre }}</dd>
+    <dt>Cédula</dt><dd>{{ socio.cedula }}</dd>
+    <dt>Plan</dt><dd>{{ socio.plan }}</dd>
+    <dt>Inscripción</dt><dd>{{ socio.inscripcion }}</dd>
+</dl>
+<p><a href="{% url 'socios' %}">Volver a socios</a></p>
+{% endblock %}

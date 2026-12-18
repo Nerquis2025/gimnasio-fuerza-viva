@@ -1,0 +1,7 @@
+{% extends "gimnasio/base.html" %}
+{% load static %}
+{% block titulo %}Clases y horarios{% endblock %}
+{% block encabezado %}Clases y horarios{% endblock %}
+{% block contenido %}
+<section><h2>Clases y horarios</h2><figure><img src="{% static 'gimnasio/clases.svg' %}" alt="Ilustración de una persona realizando ejercicio en una clase grupal" width="600" height="320"><figcaption>Ilustración original de las actividades del gimnasio.</figcaption></figure><table><caption>Horarios propuestos de clases</caption><thead><tr><th scope="col">Actividad</th><th scope="col">Días</th><th scope="col">Horario</th></tr></thead><tbody>{% for clase in clases %}<tr><td>{{ clase.actividad }}</td><td>{{ clase.dias }}</td><td>{{ clase.horario }}</td></tr>{% empty %}<tr><td colspan="3">No hay clases.</td></tr>{% endfor %}</tbody></table><p><em>Actividades y horarios ficticios para el ejercicio académico.</em></p><p><a href="{% url 'clase_prueba' %}">Solicita una clase de prueba</a>.</p></section>
+{% endblock %}

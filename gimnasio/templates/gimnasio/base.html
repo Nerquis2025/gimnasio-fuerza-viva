@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block titulo %}Inicio{% endblock %} | Gimnasio Fuerza Viva</title>
+</head>
+<body>
+    <header>
+        <h1>{% block encabezado %}Gimnasio Fuerza Viva{% endblock %}</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="{% url 'inicio' %}">Inicio</a></li>
+                <li><a href="{% url 'planes' %}">Planes y precios</a></li>
+                <li><a href="{% url 'clases' %}">Clases y horarios</a></li>
+                <li><a href="{% url 'clase_prueba' %}">Solicitar clase de prueba</a></li>
+                <li><a href="{% url 'socios' %}">Gestión de socios</a></li>
+                <li><a href="{% url 'reportes' %}">Reporte de socios</a></li>
+                <li><a href="{% url 'admin:index' %}">Administración</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        {% for mensaje in messages %}<p role="status">{{ mensaje }}</p>{% endfor %}
+        {% block contenido %}{% endblock %}
+    </main>
+    <footer><p>Gimnasio Fuerza Viva · <a href="{% url 'inicio' %}">Volver al inicio</a>.</p></footer>
+</body>
+</html>

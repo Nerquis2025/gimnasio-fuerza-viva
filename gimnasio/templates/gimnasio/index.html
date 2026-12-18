@@ -1,0 +1,8 @@
+{% extends "gimnasio/base.html" %}
+{% load static %}
+{% block titulo %}Inicio{% endblock %}
+{% block encabezado %}Gimnasio Fuerza Viva{% endblock %}
+{% block contenido %}
+<section><h2>Bienvenido a Fuerza Viva</h2><figure><img src="{% static 'gimnasio/logo.svg' %}" alt="Logotipo de Gimnasio Fuerza Viva con una pesa estilizada y el nombre del gimnasio" width="520" height="170"><figcaption>Identidad visual del gimnasio (ilustración original).</figcaption></figure><p>Somos un gimnasio de barrio con aproximadamente 200 socios. Ofrecemos planes mensuales, trimestrales y anuales y clases con horarios fijos.</p><ul><li><a href="{% url 'planes' %}">Consulta los planes y sus precios.</a></li><li><a href="{% url 'clases' %}">Revisa las clases y los horarios.</a></li><li><a href="{% url 'clase_prueba' %}">Solicita una clase de prueba.</a></li></ul></section><section><h2>Información para recepción y administración</h2><p>El equipo puede consultar <a href="{% url 'socios' %}">socios y pagos</a> y el <a href="{% url 'reportes' %}">reporte por plan</a>.</p><p><em>Datos y precios de ejemplo para el proyecto académico.</em></p></section>
+<section><h2>Socios registrados</h2>{% include "gimnasio/lista_socios.html" %}</section>
+{% endblock %}

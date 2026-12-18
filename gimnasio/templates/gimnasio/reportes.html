@@ -1,0 +1,7 @@
+{% extends "gimnasio/base.html" %}
+{% load static %}
+{% block titulo %}Reporte de socios por plan{% endblock %}
+{% block encabezado %}Reporte de socios por plan{% endblock %}
+{% block contenido %}
+<section><h2>Distribución de socios por plan</h2><table><caption>Socios registrados en la base de datos</caption><thead><tr><th>Plan</th><th>Cantidad de socios</th></tr></thead><tbody>{% for plan in planes %}<tr><td>{{ plan.nombre }}</td><td>{{ plan.cantidad }}</td></tr>{% endfor %}<tr><th>Total</th><td>{{ total }}</td></tr></tbody></table><p>Datos de prueba ficticios.</p><p><a href="{% url 'socios' %}">Consultar socios y pagos</a>.</p></section>
+{% endblock %}

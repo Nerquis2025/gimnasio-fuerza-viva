@@ -1,0 +1,105 @@
+[
+  {
+    "model": "gimnasio.plan",
+    "pk": 1,
+    "fields": {
+      "nombre": "Mensual",
+      "duracion": 1,
+      "precio": "30.00"
+    }
+  },
+  {
+    "model": "gimnasio.plan",
+    "pk": 2,
+    "fields": {
+      "nombre": "Trimestral",
+      "duracion": 3,
+      "precio": "80.00"
+    }
+  },
+  {
+    "model": "gimnasio.plan",
+    "pk": 3,
+    "fields": {
+      "nombre": "Anual",
+      "duracion": 12,
+      "precio": "300.00"
+    }
+  },
+  {
+    "model": "gimnasio.clase",
+    "pk": 1,
+    "fields": {
+      "actividad": "Entrenamiento funcional",
+      "dias": "Lunes y miércoles",
+      "horario": "07:00 y 18:00"
+    }
+  },
+  {
+    "model": "gimnasio.clase",
+    "pk": 2,
+    "fields": {
+      "actividad": "Spinning",
+      "dias": "Martes y jueves",
+      "horario": "08:00 y 19:00"
+    }
+  },
+  {
+    "model": "gimnasio.clase",
+    "pk": 3,
+    "fields": {
+      "actividad": "Baile fitness",
+      "dias": "Viernes",
+      "horario": "17:00"
+    }
+  },
+  {
+    "model": "gimnasio.clase",
+    "pk": 4,
+    "fields": {
+      "actividad": "Entrenamiento grupal",
+      "dias": "Sábado",
+      "horario": "09:00"
+    }
+  },
+  {
+    "model": "gimnasio.socio",
+    "pk": 1,
+    "fields": {
+      "nombre": "Socio de prueba A",
+      "cedula": "0000000001",
+      "plan": 1,
+      "inscripcion": "2026-12-01"
+    }
+  },
+  {
+    "model": "gimnasio.socio",
+    "pk": 2,
+    "fields": {
+      "nombre": "Socio de prueba B",
+      "cedula": "0000000002",
+      "plan": 2,
+      "inscripcion": "2026-12-01"
+    }
+  },
+  {
+    "model": "gimnasio.socio",
+    "pk": 3,
+    "fields": {
+      "nombre": "Socio de prueba C",
+      "cedula": "0000000003",
+      "plan": 3,
+      "inscripcion": "2026-12-01"
+    }
+  },
+  {
+    "model": "gimnasio.pago",
+    "pk": 1,
+    "fields": {
+      "socio": 1,
+      "plan": 1,
+      "fecha": "2026-12-01",
+      "monto": "30.00"
+    }
+  }
+]

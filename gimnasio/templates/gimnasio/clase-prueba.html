@@ -1,0 +1,8 @@
+{% extends "gimnasio/base.html" %}
+{% load static %}
+{% block titulo %}Clase de prueba{% endblock %}
+{% block encabezado %}Clase de prueba{% endblock %}
+{% block contenido %}
+<section><h2>Solicita una clase de prueba</h2><p>Completa tus datos y elige la actividad que te gustaría conocer.</p><p>Las solicitudes se implementarán en el avance 2.</p>
+<p>Consulta los <a href="{% url 'planes' %}">planes</a> y los <a href="{% url 'clases' %}">horarios</a> antes de elegir.</p></section>
+{% endblock %}

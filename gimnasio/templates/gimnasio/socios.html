@@ -1,0 +1,8 @@
+{% extends "gimnasio/base.html" %}
+{% load static %}
+{% block titulo %}Gestión de socios y pagos{% endblock %}
+{% block encabezado %}Gestión de socios y pagos{% endblock %}
+{% block contenido %}
+<section><h2>Socios registrados</h2>{% include "gimnasio/lista_socios.html" %}</section>
+<section><h2>Pagos registrados</h2><table><thead><tr><th>Socio</th><th>Plan</th><th>Fecha</th><th>Monto</th></tr></thead><tbody>{% for pago in pagos %}<tr><td>{{ pago.socio }}</td><td>{{ pago.plan }}</td><td>{{ pago.fecha }}</td><td>${{ pago.monto }}</td></tr>{% empty %}<tr><td colspan="4">No hay pagos.</td></tr>{% endfor %}</tbody></table><p>En este avance los registros se administran desde el panel de Django.</p></section>
+{% endblock %}

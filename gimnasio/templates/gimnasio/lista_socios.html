@@ -1,0 +1,10 @@
+<table>
+    <thead><tr><th>Nombre</th><th>Plan</th><th>Inscripción</th><th>Acción</th></tr></thead>
+    <tbody>
+        {% for socio in socios %}
+        <tr><td>{{ socio.nombre }}</td><td>{{ socio.plan }}</td><td>{{ socio.inscripcion }}</td><td><a href="{% url 'detalle' socio.id %}">Ver detalle</a></td></tr>
+        {% empty %}
+        <tr><td colspan="4">No hay socios registrados.</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
